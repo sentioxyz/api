@@ -2,8 +2,8 @@
 // @generated from file service/solidity/protos/common.proto (package solidity_service, syntax proto3)
 /* eslint-disable */
 
-import type { GenEnum, GenFile, GenMessage } from "@bufbuild/protobuf/codegenv2";
-import { enumDesc, fileDesc, messageDesc } from "@bufbuild/protobuf/codegenv2";
+import type { GenFile, GenMessage } from "@bufbuild/protobuf/codegenv2";
+import { fileDesc, messageDesc } from "@bufbuild/protobuf/codegenv2";
 import type { AccessListItem, AccessListItemJson, Transaction, TransactionJson, TransactionReceipt, TransactionReceiptJson } from "../../../chain/evm/protos/evm_pb.js";
 import { file_chain_evm_protos_evm } from "../../../chain/evm/protos/evm_pb.js";
 import type { Message } from "@bufbuild/protobuf";
@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file service/solidity/protos/common.proto.
  */
 export const file_service_solidity_protos_common: GenFile = /*@__PURE__*/
-  fileDesc("CiRzZXJ2aWNlL3NvbGlkaXR5L3Byb3Rvcy9jb21tb24ucHJvdG8SEHNvbGlkaXR5X3NlcnZpY2UitgEKDVN0YXRlT3ZlcnJpZGUSOQoFc3RhdGUYASADKAsyKi5zb2xpZGl0eV9zZXJ2aWNlLlN0YXRlT3ZlcnJpZGUuU3RhdGVFbnRyeRIUCgdiYWxhbmNlGAIgASgJSACIAQESEQoEY29kZRgDIAEoCUgBiAEBGiwKClN0YXRlRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4AUIKCghfYmFsYW5jZUIHCgVfY29kZSLLAgoOQmxvY2tPdmVycmlkZXMSGQoMYmxvY2tfbnVtYmVyGAEgASgJSACIAQESFgoJdGltZXN0YW1wGAIgASgJSAGIAQESFgoJZ2FzX2xpbWl0GAMgASgJSAKIAQESFwoKZGlmZmljdWx0eRgEIAEoCUgDiAEBEhUKCGJhc2VfZmVlGAUgASgJSASIAQESQwoKYmxvY2tfaGFzaBgGIAMoCzIvLnNvbGlkaXR5X3NlcnZpY2UuQmxvY2tPdmVycmlkZXMuQmxvY2tIYXNoRW50cnkaMAoOQmxvY2tIYXNoRW50cnkSCwoDa2V5GAEgASgFEg0KBXZhbHVlGAIgASgJOgI4AUIPCg1fYmxvY2tfbnVtYmVyQgwKCl90aW1lc3RhbXBCDAoKX2dhc19saW1pdEINCgtfZGlmZmljdWx0eUILCglfYmFzZV9mZWUisAgKClNpbXVsYXRpb24SCgoCaWQYASABKAkSEQoJY3JlYXRlX2F0GAIgASgJEhEKCWJ1bmRsZV9pZBgDIAEoCRIWCgpuZXR3b3JrX2lkGAUgASgJQgIYARIUCghjaGFpbl9pZBgYIAEoCUICGAESNwoKY2hhaW5fc3BlYxgbIAEoCzIhLnNvbGlkaXR5X3NlcnZpY2UuQ2hhaW5JZGVudGlmaWVyQgASDAoCdG8YCCABKAlCABIPCgVpbnB1dBgJIAEoCUIAEhYKDGJsb2NrX251bWJlchgKIAEoCUIAEhsKEXRyYW5zYWN0aW9uX2luZGV4GAsgASgJQgASDgoEZnJvbRgMIAEoCUIAEg0KA2dhcxgNIAEoCUIAEhMKCWdhc19wcmljZRgOIAEoCUIAEhcKD21heF9mZWVfcGVyX2dhcxgUIAEoCRIgChhtYXhfcHJpb3JpdHlfZmVlX3Blcl9nYXMYFSABKAkSDwoFdmFsdWUYDyABKAlCABIoCgthY2Nlc3NfbGlzdBgWIAMoCzITLmV2bS5BY2Nlc3NMaXN0SXRlbRIWCg5vcmlnaW5fdHhfaGFzaBgXIAEoCRINCgVsYWJlbBgaIAEoCRJJCg9zdGF0ZV9vdmVycmlkZXMYECADKAsyMC5zb2xpZGl0eV9zZXJ2aWNlLlNpbXVsYXRpb24uU3RhdGVPdmVycmlkZXNFbnRyeRJLChBzb3VyY2Vfb3ZlcnJpZGVzGBEgAygLMjEuc29saWRpdHlfc2VydmljZS5TaW11bGF0aW9uLlNvdXJjZU92ZXJyaWRlc0VudHJ5Ej0KDmJsb2NrX292ZXJyaWRlGBMgASgLMiAuc29saWRpdHlfc2VydmljZS5CbG9ja092ZXJyaWRlc0gAiAEBEhgKEGRlYnVnX2RlcGxveW1lbnQYGSABKAgSMwoGcmVzdWx0GBIgASgLMiMuc29saWRpdHlfc2VydmljZS5TaW11bGF0aW9uLlJlc3VsdBI0CgdzaGFyaW5nGBwgASgLMiMuc29saWRpdHlfc2VydmljZS5TaW11bGF0aW9uU2hhcmluZxpWChNTdGF0ZU92ZXJyaWRlc0VudHJ5EgsKA2tleRgBIAEoCRIuCgV2YWx1ZRgCIAEoCzIfLnNvbGlkaXR5X3NlcnZpY2UuU3RhdGVPdmVycmlkZToCOAEaNgoUU291cmNlT3ZlcnJpZGVzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ARplCgZSZXN1bHQSJQoLdHJhbnNhY3Rpb24YASABKAsyEC5ldm0uVHJhbnNhY3Rpb24SNAoTdHJhbnNhY3Rpb25fcmVjZWlwdBgCIAEoCzIXLmV2bS5UcmFuc2FjdGlvblJlY2VpcHRCEQoPX2Jsb2NrX292ZXJyaWRlIkkKEVNpbXVsYXRpb25TaGFyaW5nEhEKCWlzX3B1YmxpYxgBIAEoCBIKCgJpZBgCIAEoCRIVCg1zaW11bGF0aW9uX2lkGAMgASgJIkoKD0NoYWluSWRlbnRpZmllchIUCghjaGFpbl9pZBgBIAEoCUIASAASEwoHZm9ya19pZBgCIAEoCUIASABCDAoKaWRlbnRpZmllciKhAgoPQmFzZUNoYWluQ29uZmlnEhAKCGVuZHBvaW50GAEgASgJEhYKDmRlYnVnX2VuZHBvaW50GAIgASgJEkAKE3NvdXJjZV9mZXRjaGVyX3R5cGUYAyABKA4yIy5zb2xpZGl0eV9zZXJ2aWNlLlNvdXJjZUZldGNoZXJUeXBlEh8KF3NvdXJjZV9mZXRjaGVyX2VuZHBvaW50GAQgASgJEh4KFnNvdXJjZV9mZXRjaGVyX3RpbWVvdXQYBSABKAMSHwoXc291cmNlX2ZldGNoZXJfYXBpX2tleXMYBiADKAkSJAoXb2tsaW5rX2NoYWluX3Nob3J0X25hbWUYByABKAlIAIgBAUIaChhfb2tsaW5rX2NoYWluX3Nob3J0X25hbWUqUAoRU291cmNlRmV0Y2hlclR5cGUSDQoJRVRIRVJTQ0FOEAASDgoKQkxPQ0tTQ09VVBABEgoKBk9LTElOSxACEhAKDEVUSEVSU0NBTl9WMhADQipaKHNlbnRpb3h5ei9zZW50aW8vc2VydmljZS9zb2xpZGl0eS9wcm90b3NiBnByb3RvMw", [file_chain_evm_protos_evm]);
+  fileDesc("CiRzZXJ2aWNlL3NvbGlkaXR5L3Byb3Rvcy9jb21tb24ucHJvdG8SEHNvbGlkaXR5X3NlcnZpY2UitgEKDVN0YXRlT3ZlcnJpZGUSOQoFc3RhdGUYASADKAsyKi5zb2xpZGl0eV9zZXJ2aWNlLlN0YXRlT3ZlcnJpZGUuU3RhdGVFbnRyeRIUCgdiYWxhbmNlGAIgASgJSACIAQESEQoEY29kZRgDIAEoCUgBiAEBGiwKClN0YXRlRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4AUIKCghfYmFsYW5jZUIHCgVfY29kZSLLAgoOQmxvY2tPdmVycmlkZXMSGQoMYmxvY2tfbnVtYmVyGAEgASgJSACIAQESFgoJdGltZXN0YW1wGAIgASgJSAGIAQESFgoJZ2FzX2xpbWl0GAMgASgJSAKIAQESFwoKZGlmZmljdWx0eRgEIAEoCUgDiAEBEhUKCGJhc2VfZmVlGAUgASgJSASIAQESQwoKYmxvY2tfaGFzaBgGIAMoCzIvLnNvbGlkaXR5X3NlcnZpY2UuQmxvY2tPdmVycmlkZXMuQmxvY2tIYXNoRW50cnkaMAoOQmxvY2tIYXNoRW50cnkSCwoDa2V5GAEgASgFEg0KBXZhbHVlGAIgASgJOgI4AUIPCg1fYmxvY2tfbnVtYmVyQgwKCl90aW1lc3RhbXBCDAoKX2dhc19saW1pdEINCgtfZGlmZmljdWx0eUILCglfYmFzZV9mZWUisAgKClNpbXVsYXRpb24SCgoCaWQYASABKAkSEQoJY3JlYXRlX2F0GAIgASgJEhEKCWJ1bmRsZV9pZBgDIAEoCRIWCgpuZXR3b3JrX2lkGAUgASgJQgIYARIUCghjaGFpbl9pZBgYIAEoCUICGAESNwoKY2hhaW5fc3BlYxgbIAEoCzIhLnNvbGlkaXR5X3NlcnZpY2UuQ2hhaW5JZGVudGlmaWVyQgASDAoCdG8YCCABKAlCABIPCgVpbnB1dBgJIAEoCUIAEhYKDGJsb2NrX251bWJlchgKIAEoCUIAEhsKEXRyYW5zYWN0aW9uX2luZGV4GAsgASgJQgASDgoEZnJvbRgMIAEoCUIAEg0KA2dhcxgNIAEoCUIAEhMKCWdhc19wcmljZRgOIAEoCUIAEhcKD21heF9mZWVfcGVyX2dhcxgUIAEoCRIgChhtYXhfcHJpb3JpdHlfZmVlX3Blcl9nYXMYFSABKAkSDwoFdmFsdWUYDyABKAlCABIoCgthY2Nlc3NfbGlzdBgWIAMoCzITLmV2bS5BY2Nlc3NMaXN0SXRlbRIWCg5vcmlnaW5fdHhfaGFzaBgXIAEoCRINCgVsYWJlbBgaIAEoCRJJCg9zdGF0ZV9vdmVycmlkZXMYECADKAsyMC5zb2xpZGl0eV9zZXJ2aWNlLlNpbXVsYXRpb24uU3RhdGVPdmVycmlkZXNFbnRyeRJLChBzb3VyY2Vfb3ZlcnJpZGVzGBEgAygLMjEuc29saWRpdHlfc2VydmljZS5TaW11bGF0aW9uLlNvdXJjZU92ZXJyaWRlc0VudHJ5Ej0KDmJsb2NrX292ZXJyaWRlGBMgASgLMiAuc29saWRpdHlfc2VydmljZS5CbG9ja092ZXJyaWRlc0gAiAEBEhgKEGRlYnVnX2RlcGxveW1lbnQYGSABKAgSMwoGcmVzdWx0GBIgASgLMiMuc29saWRpdHlfc2VydmljZS5TaW11bGF0aW9uLlJlc3VsdBI0CgdzaGFyaW5nGBwgASgLMiMuc29saWRpdHlfc2VydmljZS5TaW11bGF0aW9uU2hhcmluZxpWChNTdGF0ZU92ZXJyaWRlc0VudHJ5EgsKA2tleRgBIAEoCRIuCgV2YWx1ZRgCIAEoCzIfLnNvbGlkaXR5X3NlcnZpY2UuU3RhdGVPdmVycmlkZToCOAEaNgoUU291cmNlT3ZlcnJpZGVzRW50cnkSCwoDa2V5GAEgASgJEg0KBXZhbHVlGAIgASgJOgI4ARplCgZSZXN1bHQSJQoLdHJhbnNhY3Rpb24YASABKAsyEC5ldm0uVHJhbnNhY3Rpb24SNAoTdHJhbnNhY3Rpb25fcmVjZWlwdBgCIAEoCzIXLmV2bS5UcmFuc2FjdGlvblJlY2VpcHRCEQoPX2Jsb2NrX292ZXJyaWRlIkkKEVNpbXVsYXRpb25TaGFyaW5nEhEKCWlzX3B1YmxpYxgBIAEoCBIKCgJpZBgCIAEoCRIVCg1zaW11bGF0aW9uX2lkGAMgASgJIkoKD0NoYWluSWRlbnRpZmllchIUCghjaGFpbl9pZBgBIAEoCUIASAASEwoHZm9ya19pZBgCIAEoCUIASABCDAoKaWRlbnRpZmllckIqWihzZW50aW94eXovc2VudGlvL3NlcnZpY2Uvc29saWRpdHkvcHJvdG9zYgZwcm90bzM", [file_chain_evm_protos_evm]);
 
 /**
  * @generated from message solidity_service.StateOverride
@@ -536,127 +536,4 @@ export type ChainIdentifierJson = {
  */
 export const ChainIdentifierSchema: GenMessage<ChainIdentifier, {jsonType: ChainIdentifierJson}> = /*@__PURE__*/
   messageDesc(file_service_solidity_protos_common, 4);
-
-/**
- * @generated from message solidity_service.BaseChainConfig
- */
-export type BaseChainConfig = Message<"solidity_service.BaseChainConfig"> & {
-  /**
-   * @generated from field: string endpoint = 1;
-   */
-  endpoint: string;
-
-  /**
-   * @generated from field: string debug_endpoint = 2;
-   */
-  debugEndpoint: string;
-
-  /**
-   * @generated from field: solidity_service.SourceFetcherType source_fetcher_type = 3;
-   */
-  sourceFetcherType: SourceFetcherType;
-
-  /**
-   * @generated from field: string source_fetcher_endpoint = 4;
-   */
-  sourceFetcherEndpoint: string;
-
-  /**
-   * @generated from field: int64 source_fetcher_timeout = 5;
-   */
-  sourceFetcherTimeout: bigint;
-
-  /**
-   * @generated from field: repeated string source_fetcher_api_keys = 6;
-   */
-  sourceFetcherApiKeys: string[];
-
-  /**
-   * @generated from field: optional string oklink_chain_short_name = 7;
-   */
-  oklinkChainShortName?: string | undefined;
-};
-
-/**
- * @generated from message solidity_service.BaseChainConfig
- */
-export type BaseChainConfigJson = {
-  /**
-   * @generated from field: string endpoint = 1;
-   */
-  endpoint?: string;
-
-  /**
-   * @generated from field: string debug_endpoint = 2;
-   */
-  debugEndpoint?: string;
-
-  /**
-   * @generated from field: solidity_service.SourceFetcherType source_fetcher_type = 3;
-   */
-  sourceFetcherType?: SourceFetcherTypeJson;
-
-  /**
-   * @generated from field: string source_fetcher_endpoint = 4;
-   */
-  sourceFetcherEndpoint?: string;
-
-  /**
-   * @generated from field: int64 source_fetcher_timeout = 5;
-   */
-  sourceFetcherTimeout?: string;
-
-  /**
-   * @generated from field: repeated string source_fetcher_api_keys = 6;
-   */
-  sourceFetcherApiKeys?: string[];
-
-  /**
-   * @generated from field: optional string oklink_chain_short_name = 7;
-   */
-  oklinkChainShortName?: string;
-};
-
-/**
- * Describes the message solidity_service.BaseChainConfig.
- * Use `create(BaseChainConfigSchema)` to create a new message.
- */
-export const BaseChainConfigSchema: GenMessage<BaseChainConfig, {jsonType: BaseChainConfigJson}> = /*@__PURE__*/
-  messageDesc(file_service_solidity_protos_common, 5);
-
-/**
- * @generated from enum solidity_service.SourceFetcherType
- */
-export enum SourceFetcherType {
-  /**
-   * @generated from enum value: ETHERSCAN = 0;
-   */
-  ETHERSCAN = 0,
-
-  /**
-   * @generated from enum value: BLOCKSCOUT = 1;
-   */
-  BLOCKSCOUT = 1,
-
-  /**
-   * @generated from enum value: OKLINK = 2;
-   */
-  OKLINK = 2,
-
-  /**
-   * @generated from enum value: ETHERSCAN_V2 = 3;
-   */
-  ETHERSCAN_V2 = 3,
-}
-
-/**
- * @generated from enum solidity_service.SourceFetcherType
- */
-export type SourceFetcherTypeJson = "ETHERSCAN" | "BLOCKSCOUT" | "OKLINK" | "ETHERSCAN_V2";
-
-/**
- * Describes the enum solidity_service.SourceFetcherType.
- */
-export const SourceFetcherTypeSchema: GenEnum<SourceFetcherType, SourceFetcherTypeJson> = /*@__PURE__*/
-  enumDesc(file_service_solidity_protos_common, 0);
 
