@@ -13,6 +13,5 @@ export { ObservabilityService } from './gen/service/observability/protos/observa
 export { PriceService } from './gen/service/price/protos/price_pb.js'
 export { ProcessorService } from './gen/service/processor/protos/processor_service_pb.js'
 export { ProcessorServiceExt } from './gen/service/processor/ext_protos/processor_service_ext_pb.js'
-export { ForkService } from './gen/service/solidity/protos/fork_service_pb.js'
 export { SolidityAPIService } from './gen/service/solidity/protos/solidity_api_service_pb.js'
 export { WebService } from './gen/service/web/protos/web_service_pb.js'
