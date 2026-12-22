@@ -37,6 +37,6 @@
     "json": "^11.0.0",
     "semantic-release": "^25.0.5",
     "tsx": "^4.22.4",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   }
 }
