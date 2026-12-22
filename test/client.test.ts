@@ -15,7 +15,6 @@ import {
   PriceService,
   ProcessorService,
   ProcessorServiceExt,
-  ForkService,
   SolidityAPIService,
   WebService,
 } from '../src/index.js'
@@ -130,7 +129,6 @@ test('every exported service is a usable descriptor', () => {
     PriceService,
     ProcessorService,
     ProcessorServiceExt,
-    ForkService,
     SolidityAPIService,
     WebService,
   ]
