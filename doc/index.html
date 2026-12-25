@@ -3287,103 +3287,6 @@ ul.nav-tabs {
     "url" : "https://prometheus.io/docs/prometheus/latest/querying/basics/"
   }
 };
-    defs["common.RetentionQuery"] = {
-  "type" : "object",
-  "properties" : {
-    "criteria" : {
-      "$ref" : "#/components/schemas/common.RetentionQuery.Criteria"
-    },
-    "groupBy" : {
-      "type" : "array",
-      "items" : {
-        "type" : "string"
-      }
-    },
-    "interval" : {
-      "$ref" : "#/components/schemas/common.RetentionQuery.Interval"
-    },
-    "resources" : {
-      "title" : "only support 2 resources",
-      "type" : "array",
-      "items" : {
-        "$ref" : "#/components/schemas/common.RetentionQuery.Resource"
-      }
-    },
-    "segmentBy" : {
-      "type" : "array",
-      "items" : {
-        "$ref" : "#/components/schemas/common.SegmentParameter"
-      }
-    },
-    "selectorExpr" : {
-      "$ref" : "#/components/schemas/common.SelectorExpr"
-    },
-    "windowSize" : {
-      "type" : "integer",
-      "format" : "int32"
-    }
-  }
-};
-    defs["common.RetentionQuery.Criteria"] = {
-  "type" : "string",
-  "default" : "OnOrAfter",
-  "enum" : [ "OnOrAfter", "On" ]
-};
-    defs["common.RetentionQuery.Filter"] = {
-  "type" : "object",
-  "properties" : {
-    "propertyFilter" : {
-      "$ref" : "#/components/schemas/common.SelectorExpr"
-    },
-    "timeFilter" : {
-      "$ref" : "#/components/schemas/common.RetentionQuery.Filter.TimeFilter"
-    }
-  }
-};
-    defs["common.RetentionQuery.Filter.TimeFilter"] = {
-  "type" : "object",
-  "properties" : {
-    "type" : {
-      "$ref" : "#/components/schemas/common.RetentionQuery.Filter.TimeFilter.Type"
-    }
-  }
-};
-    defs["common.RetentionQuery.Filter.TimeFilter.Type"] = {
-  "type" : "string",
-  "default" : "Disable",
-  "enum" : [ "Disable", "FirstInTimeRange", "FirstInGlobal" ]
-};
-    defs["common.RetentionQuery.Interval"] = {
-  "type" : "object",
-  "properties" : {
-    "unit" : {
-      "$ref" : "#/components/schemas/common.RetentionQuery.Interval.Unit"
-    },
-    "value" : {
-      "type" : "integer",
-      "format" : "int32"
-    }
-  }
-};
-    defs["common.RetentionQuery.Interval.Unit"] = {
-  "type" : "string",
-  "default" : "Day",
-  "enum" : [ "Day", "Week", "Month" ]
-};
-    defs["common.RetentionQuery.Resource"] = {
-  "type" : "object",
-  "properties" : {
-    "eventNames" : {
-      "type" : "array",
-      "items" : {
-        "type" : "string"
-      }
-    },
-    "filter" : {
-      "$ref" : "#/components/schemas/common.RetentionQuery.Filter"
-    }
-  }
-};
     defs["common.RichStruct"] = {
   "type" : "object",
   "properties" : {
@@ -3460,17 +3363,6 @@ ul.nav-tabs {
   "type" : "string",
   "default" : "NULL_VALUE",
   "enum" : [ "NULL_VALUE" ]
-};
-    defs["common.SegmentParameter"] = {
-  "type" : "object",
-  "properties" : {
-    "allUsers" : {
-      "type" : "boolean"
-    },
-    "cohortId" : {
-      "type" : "string"
-    }
-  }
 };
     defs["common.SegmentationQuery"] = {
   "type" : "object",
@@ -4040,6 +3932,7 @@ ul.nav-tabs {
 };
     defs["insights_service.DataSource"] = {
   "type" : "string",
+  "description" : " - COHORTS: No longer served: a query with this data source is rejected. The value stays\nso that saved panels naming it still decode to it instead of to METRICS.",
   "default" : "METRICS",
   "enum" : [ "METRICS", "EVENTS", "PRICE", "FORMULA", "COHORTS", "SYSTEM_SQL" ]
 };
@@ -5715,9 +5608,6 @@ ul.nav-tabs {
         "$ref" : "#/components/schemas/common.Query"
       }
     },
-    "retentionQuery" : {
-      "$ref" : "#/components/schemas/common.RetentionQuery"
-    },
     "segmentationQueries" : {
       "type" : "array",
       "items" : {
@@ -6216,6 +6106,7 @@ ul.nav-tabs {
 };
     defs["web_service.Chart.DataSourceType"] = {
   "type" : "string",
+  "description" : " - RETENTION: No longer served: such a panel renders a placeholder. The value stays so\nthat saved panels of this kind still decode to it instead of to METRICS.",
   "default" : "METRICS",
   "enum" : [ "METRICS", "NOTES", "ANALYTICS", "INSIGHTS", "EVENTS", "RETENTION", "SQL", "GROUP" ]
 };
